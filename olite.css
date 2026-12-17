@@ -38,9 +38,7 @@ header .wrap{display:flex;align-items:center;gap:28px;height:62px;padding:0 14px
 header.sc .wrap{box-shadow:var(--sh2)}
 .logo{font-weight:800;font-size:22px;letter-spacing:-.03em}.logo i{display:none}
 nav{display:flex;gap:6px;font-weight:600;color:var(--muted);flex:1;font-size:14px}
-nav a{padding:8px 14px;border-radius:var(--r-pill);transition:background .2s,color .2s}
-nav a:hover{background:var(--sand2);color:var(--ink)}nav a.on{background:var(--clay);color:var(--ink)}
-.right{display:flex;gap:6px;align-items:center;font-weight:600;font-size:14px}.right>a:not(.btn){padding:8px 12px;border-radius:var(--r-pill);transition:background .2s}.right>a:not(.btn):hover{background:var(--sand2)}
+.right{display:flex;gap:6px;align-items:center;font-weight:600;font-size:14px}
 .menu{display:none;font-size:26px}
 
 /* boutons */
@@ -214,15 +212,20 @@ footer{border-radius:var(--r-xl) var(--r-xl) 0 0}footer .wrap.fcols{grid-templat
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}.hero h1 .u path{stroke-dashoffset:0}}
 
-/* ===== Palettes : chaque teinte a son encre assortie ===== */
-html[data-theme=ardoise]{--ink:#12202B;--dark:#12202B;--accent:#12202B;--muted:#586674;--blush:#F0F3F5;--sand2:#E6EBEF;--clay:#D3DCE4;--line:#D5DCE2;--field:#7C8A97;--on-dark:#CBD5DD}
-html[data-theme=pierre]{--ink:#1C1814;--dark:#1C1814;--accent:#1C1814;--muted:#6A6258;--blush:#F3EFE8;--sand2:#EAE4DA;--clay:#DDD5C8;--line:#D9D2C7;--field:#8B8274;--on-dark:#D8D1C6}
-html[data-theme=sauge]{--ink:#13241C;--dark:#13241C;--accent:#13241C;--muted:#55645A;--blush:#EFF3F0;--sand2:#E4EAE5;--clay:#D0DAD3;--line:#D3DCD5;--field:#7A8A7F;--on-dark:#CBD7CF}
-html[data-theme=prune]{--ink:#1E1626;--dark:#1E1626;--accent:#1E1626;--muted:#665D70;--blush:#F4F1F5;--sand2:#EAE5ED;--clay:#D9D1DF;--line:#DBD5E0;--field:#867D90;--on-dark:#D3CBDA}
-html[data-theme=petrole]{--ink:#0E2A2F;--dark:#0E2A2F;--accent:#0E2A2F;--muted:#4F666A;--blush:#EEF4F4;--sand2:#E0EBEB;--clay:#C6DADA;--line:#CFDEDE;--field:#729094;--on-dark:#C4D8D9}
-html[data-theme=encre]{--blush:#FAF8F5}
+/* ===== Palettes ===== */
+/* palettes : encre neutre (jamais teintée), fonds et filets teintés */
+html[data-theme=ardoise]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#F0F3F5;--sand2:#E6EBEF;--clay:#D3DCE4;--line:#D5DCE2;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=ciel]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#EEF4FB;--sand2:#E1ECF8;--clay:#C9DCF1;--line:#CFE0F2;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=petrole]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#EEF4F4;--sand2:#E0EBEB;--clay:#C6DADA;--line:#CFDEDE;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=menthe]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#EDF6F2;--sand2:#DFEEE7;--clay:#C5E0D3;--line:#CDE3D8;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=sauge]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#EFF3F0;--sand2:#E4EAE5;--clay:#D0DAD3;--line:#D3DCD5;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=prune]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F4F1F5;--sand2:#EAE5ED;--clay:#D9D1DF;--line:#DBD5E0;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=lavande]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F3F1FA;--sand2:#E8E4F5;--clay:#D5CEEC;--line:#DAD5EE;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=pierre]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F3EFE8;--sand2:#EAE4DA;--clay:#DDD5C8;--line:#D9D2C7;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=argile]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F7EFE9;--sand2:#EEE0D4;--clay:#E0CBB9;--line:#E3D3C5;--field:#808080;--on-dark:#D4D4D4}
+
 .theme-sw{position:fixed;left:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:8px 12px;box-shadow:var(--sh2);font-size:12px;font-weight:700}
-.theme-sw button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);transition:transform .2s}
+.theme-sw button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #cfcac3;cursor:pointer;background:var(--a);transition:transform .2s}
 .theme-sw button:hover{transform:scale(1.12)}.theme-sw button.on{box-shadow:0 0 0 2px var(--ink)}
 @media(max-width:800px){.theme-sw span{display:none}}
 
