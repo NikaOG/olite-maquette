@@ -411,4 +411,9 @@ nav a:hover,nav a.on{color:var(--ink)}
 .fixed-zone .sectors .secs{margin-top:40px}
 @media(max-width:800px){.fx{display:none}.fixed-zone>section{background:var(--sand2)}.fixed-zone .sectors{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){.fx{position:relative;height:0;margin:0}}
-.fixed-zone~*{position:relative;z-index:2}.fixed-zone~section:not(.band){background:#fff}.fixed-zone{overflow:clip}
+.fixed-zone~section,.fixed-zone~footer{position:relative;z-index:2}.fixed-zone~section:not(.band){background:#fff}.fixed-zone{overflow:clip}
+
+/* ===== Soulignement au survol : seulement sur les liens de navigation, jamais sur les titres de cartes ===== */
+a.card h3,.ap h3,.b h3,.sec h3,.row2 b,.pc h3{background:none!important;background-image:none!important}
+a.card:hover h3,.ap:hover h3,.b:hover h3,.sec:hover h3{background-size:0!important}
+.theme-sw{position:fixed!important}
