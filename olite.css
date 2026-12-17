@@ -360,3 +360,8 @@ nav a:hover,nav a.on{color:var(--ink)}
 .ms:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .row2,.row2:hover{transform:none;box-shadow:none}.row2:hover{border-color:var(--field)}
 .mwin{box-shadow:var(--sh1)}
+
+/* ===== Icônes au trait (Hugeicons) ===== */
+.ic{fill:none}
+.ico .ic{width:22px;height:22px}.sec .ico .ic{width:28px;height:28px}.ms .ico .ic,.stats .ico .ic{width:20px;height:20px}
+.ic.sm{width:16px;height:16px}
