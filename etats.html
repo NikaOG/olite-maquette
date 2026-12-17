@@ -1,0 +1,47 @@
+<!doctype html><html lang="fr"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Olite — états des composants</title><link rel="stylesheet" href="olite.css"><link rel="stylesheet" href="parcours.css">
+<style>.s{padding:28px 0;border-top:1px solid var(--line)}.s h2{margin-bottom:6px}.s p.n{color:var(--muted);font-size:14px;margin-bottom:16px;max-width:60em}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.dark{background:var(--dark);padding:20px;color:#fff}.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.sw div{border:1px solid var(--line);font-size:13px}.sw i{display:block;height:44px}.sw b{display:block;padding:8px 10px 0}.sw span{display:block;padding:0 10px 8px;color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--sand2)}</style></head><body>
+<header><div class="wrap"><a class="logo" href="accueil.html">Olite</a><nav><a href="repertoire.html">Organisations</a><a class="on" href="etats.html">États des composants</a></nav><div class="right"><a class="btn" href="revendiquer.html">Ajouter mon ONG</a></div></div></header>
+<div class="wrap"><h1 style="margin:32px 0 8px;font-size:30px">États des composants</h1><p class="lead">Page de référence pour le développeur. Les exemples sont vivants : survolez, ou naviguez à la touche Tab.</p>
+
+<div class="s"><h2>Couleurs et rôles</h2><p class="n">Une couleur, un rôle. Les variables sont dans <code>:root</code> de olite.css.</p>
+<div class="sw">
+<div><i style="background:#141414"></i><b>Encre #141414</b><span>texte, titres, boutons, liens</span></div>
+<div><i style="background:#6B635E"></i><b>Texte gris #6B635E</b><span>texte secondaire</span></div>
+<div><i style="background:#FFF7F3"></i><b>Fond doux #FFF7F3</b><span>sections en alternance</span></div>
+<div><i style="background:#F7F2EA"></i><b>Bloc #F7F2EA</b><span>regrouper : chiffres, étiquettes</span></div>
+<div><i style="background:#F2E7DE"></i><b>Teinte #F2E7DE</b><span>mettre en avant : statut, initiales</span></div>
+<div><i style="background:#EBE3DC"></i><b>Filet #EBE3DC</b><span>séparateurs décoratifs</span></div>
+<div><i style="background:#8B857C"></i><b>Contour #8B857C</b><span>bordure des champs (3,7:1)</span></div>
+<div><i style="background:#A03A22"></i><b>Urgence #A03A22</b><span>échéance de 7 jours ou moins</span></div>
+<div><i style="background:#1F6B4A"></i><b>Réussi #1F6B4A</b><span>fait, validé, jauge</span></div>
+<div><i style="background:#D9D4D0"></i><b>Sur sombre #D9D4D0</b><span>texte secondaire sur encre</span></div>
+</div></div>
+
+<div class="s"><h2>Boutons</h2><p class="n">Survol : le bouton monte de 2 px avec une ombre nette. Clavier : contour de 2 px, décalé de 3 px. Durée 0,2 s.</p>
+<div class="row"><a class="btn" href="#">Principal</a><a class="btn alt" href="#">Secondaire</a><a class="btn disabled" href="#">Désactivé</a></div>
+<div class="dark" style="margin-top:14px"><div class="row"><a class="btn alt" style="background:#fff;border-color:#fff" href="#">Sur fond sombre</a></div></div></div>
+
+<div class="s"><h2>Liens et navigation</h2><p class="n">Les liens sont toujours soulignés. Au survol, le trait passe de 1 à 2 px. Dans le menu, un trait de 2 px glisse sous l'élément.</p>
+<div class="row"><a class="link" href="#">Voir toutes les opportunités →</a><nav style="flex:none"><a href="#">Organisations</a><a class="on" href="#">Opportunités</a><a href="#">Panorama</a></nav></div></div>
+
+<div class="s"><h2>Champs et choix</h2><p class="n">Bordure de 1 px à 3,7:1. Au survol, elle passe en encre. Au clavier, un contour de 2 px entoure le champ.</p>
+<div class="row" style="align-items:stretch"><div class="field" style="min-width:220px"><small>Quoi</small><span>Nom ou mot-clé</span></div><div style="width:260px"><div class="choice on"><i></i><div><b>Je représente une ONG</b><p>Choisi</p></div></div></div><div style="width:260px"><div class="choice"><i></i><div><b>Je cherche des partenaires</b><p>Non choisi, survolez-moi</p></div></div></div></div>
+<div style="max-width:320px;margin-top:14px"><div class="opt"><span><i></i>Santé</span><b>78</b></div><div class="opt on"><span><i></i>Bamako</span><b>132</b></div></div></div>
+
+<div class="s"><h2>Étiquettes et filtres</h2><p class="n">Les puces de filtre passent en encre au survol. Les étiquettes de secteur sont informatives : elles ne bougent pas.</p>
+<div class="chips" style="margin-top:0"><span class="chipf on">Actif</span><span class="chipf">Survolez-moi</span><a class="chip" href="#">Éducation<b>152</b></a><a class="chip" href="#">Santé<b>78</b></a></div><div class="tags" style="margin-top:12px"><span class="tag">Environnement</span><span class="tag">Emploi</span></div></div>
+
+<div class="s"><h2>Cartes et échéances</h2><p class="n">Carte cliquable : contour encre, légère montée de 3 px, ombre douce. Badge d'échéance : brique à 7 jours ou moins, teinte au-delà (classe <code>calm</code>).</p>
+<div class="grid"><a class="card org" href="#"><div class="top"><div class="ini">AR</div><div><h3>Carte cliquable</h3><div class="meta">Bamako · survolez-moi</div></div></div><div class="foot"><span>Fiche à revendiquer</span><span class="link">C'est vous ?</span></div></a>
+<div class="card"><div class="deadline" style="border:0;padding:0"><div class="days">2<small>jours</small></div><div><h3>Urgent</h3><p>Clôture dans 2 jours</p></div></div><div class="deadline"><div class="days calm">23<small>jours</small></div><div><h3>Plus tard</h3><p>Clôture dans 23 jours</p></div></div></div></div></div>
+
+<div class="s"><h2>Règles communes</h2><table><tr><th>Élément</th><th>Repos</th><th>Survol</th><th>Clavier (Tab)</th></tr>
+<tr><td>Bouton principal</td><td>fond encre, texte blanc</td><td>monte de 2 px, ombre</td><td>contour encre 2 px</td></tr>
+<tr><td>Bouton secondaire</td><td>fond bloc</td><td>fond encre, texte blanc</td><td>contour encre 2 px</td></tr>
+<tr><td>Lien</td><td>souligné 1 px</td><td>souligné 2 px</td><td>contour encre 2 px</td></tr>
+<tr><td>Carte</td><td>filet 1 px</td><td>contour encre, monte de 3 px</td><td>contour encre 2 px</td></tr>
+<tr><td>Champ, choix</td><td>contour 3,7:1</td><td>contour encre</td><td>contour encre 2 px</td></tr>
+<tr><td>Puce de filtre</td><td>blanc, filet</td><td>fond encre, texte blanc</td><td>contour encre 2 px</td></tr>
+<tr><td>Fond sombre</td><td>texte blanc ou #D9D4D0</td><td>idem, contour blanc au clavier</td><td>contour blanc 2 px</td></tr></table>
+<p class="n" style="margin-top:12px">Mouvement réduit : si le visiteur le demande (<code>prefers-reduced-motion</code>), toutes les transitions sont coupées. Aucun arrondi nulle part, sauf le point des boutons radio.</p></div>
+</div><footer><div class="wrap"><span>Olite · référence des états</span><span>Maquette de proposition</span></div></footer></body></html>
