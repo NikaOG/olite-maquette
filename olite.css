@@ -315,3 +315,48 @@ a.card h3,.ap h3,.b h3{width:fit-content;padding-bottom:2px}
 .ap{gap:12px}.org{gap:14px}
 section{padding:48px 0}
 .res .card p{display:none}
+
+/* ===== En-tête comme olitehub.com : pleine largeur, blanc translucide, filet, nav centrée ===== */
+header{position:sticky;top:0;z-index:30;padding:0;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;max-width:1160px;padding:0 24px;gap:16px;background:none;border:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+header.sc .wrap{box-shadow:none}header.sc{box-shadow:0 1px 12px rgba(20,20,20,.05)}
+.logo{font-weight:600;font-size:22px;letter-spacing:-.03em}
+nav{justify-content:center;gap:22px;font-size:14px;font-weight:500;color:var(--muted);flex:none}
+nav a:hover,nav a.on{color:var(--ink)}
+.right{justify-self:end;gap:16px;font-size:13px;font-weight:500}
+.right .btn{min-height:36px;padding:0 16px;font-size:13px;border-radius:var(--r-md);box-shadow:none}
+.right .btn:hover{transform:none;box-shadow:0 6px 14px rgba(20,20,20,.18)}
+@media(max-width:800px){header .wrap{display:flex;justify-content:space-between;height:56px;padding:0 16px}header{padding:0}}
+
+/* ===== Seconde section comme olitehub.com : fond teinté, trois cartes blanches avec aperçu ===== */
+.proof{background:var(--clay);padding:96px 0}
+.proof h2{font-size:42px;line-height:1.1;letter-spacing:-.035em}.proof h2 .dim{color:var(--muted);font-weight:500;font-size:.62em;letter-spacing:-.02em}
+.proof .lead{margin:16px 0 40px;max-width:30em}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pc{background:#fff;border-radius:var(--r-xl);padding:12px 12px 24px;box-shadow:var(--sh1);transition:transform .25s var(--ease),box-shadow .25s}
+.pc:hover{transform:translateY(-4px);box-shadow:var(--sh2)}
+.pc h3{font-size:17px;margin:20px 12px 6px}.pc p{font-size:14px;color:var(--muted);margin:0 12px}
+.shot{aspect-ratio:4/3;background:var(--blush);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;display:flex;flex-direction:column;gap:10px;justify-content:center;overflow:hidden}
+.mf{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:8px 8px 8px 12px;font-size:12px;color:var(--muted)}.mf i{font-style:normal;background:var(--ink);color:#fff;border-radius:var(--r-sm);padding:4px 10px;font-weight:700}
+.mr{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:9px 12px;transition:border-color .2s}
+.pc:hover .mr{border-color:var(--field)}
+.mr .ini{width:30px;height:30px;font-size:11px;border-radius:var(--r-md)}.mr .days{width:36px;height:36px;font-size:14px;border-radius:var(--r-md)}.mr .days small{font-size:9px}
+.mt b{display:block;font-size:12.5px}.mt small{font-size:11px;color:var(--muted)}
+.mr.new{border-color:var(--ink)}.mr .dot{width:8px;height:8px;border-radius:50%;background:var(--urgent);flex:none}.mr .okc{color:var(--green)}
+@media(max-width:1000px){.pgrid{grid-template-columns:1fr 1fr}.pc:last-child{grid-column:span 2}}
+@media(max-width:800px){.proof{padding:56px 0}.proof h2{font-size:30px}.pgrid{grid-template-columns:1fr}.pc:last-child{grid-column:auto}}
+
+/* ===== Plus d'effet lumineux ===== */
+.gl::after,.b.big::after,.b.big.gl::after{display:none!important}
+.cta::before{background:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/48px 48px}
+
+/* ===== Méthode : états cohérents (repos, survol, actif, passé), plus de glissement ===== */
+.ms{transition:background .2s,border-color .2s,box-shadow .2s}
+.ms:hover{background:var(--blush);border-color:var(--line)}
+.ms:hover .ico{background:var(--clay)}
+.ms.on,.ms.on:hover{background:var(--blush);border-color:var(--line);box-shadow:var(--sh1)}
+.ms.on .ico,.ms.on:hover .ico,.ms.past .ico{background:var(--ink);color:#fff;transform:none}
+.ms .ico{transform:none}
+.ms:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.row2,.row2:hover{transform:none;box-shadow:none}.row2:hover{border-color:var(--field)}
+.mwin{box-shadow:var(--sh1)}
