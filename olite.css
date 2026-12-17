@@ -3,7 +3,7 @@
    Un role par couleur : encre = lire et agir, gris = secondaire, fond doux = alterner, bloc = regrouper,
    teinte = mettre en avant, brique = echeance <= 7 jours, vert = fait ou valide. */
 :root{
-  --ink:#141414;--muted:#6B635E;--sand:#fff;--sand2:#F4F1EC;--blush:#FAF8F5;--clay:#ECE8E1;--line:#E6E2DB;
+  --ink:#141414;--muted:#6B635E;--sand:#fff;--sand2:#F6F4F0;--blush:#FBFAF8;--clay:#F0EDE8;--line:#E8E5DF;
   --accent:#141414;--accent-d:#000;--green:#1F6B4A;--dark:#141414;--field:#8B857C;--urgent:#A03A22;--on-dark:#D9D4D0;
   --r-sm:3px;--r-md:6px;--r-lg:10px;--r-xl:14px;--r-pill:6px;
   --sh1:0 1px 2px rgba(40,36,32,.05),0 4px 14px rgba(40,36,32,.05);
@@ -214,15 +214,15 @@ footer{border-radius:var(--r-xl) var(--r-xl) 0 0}footer .wrap.fcols{grid-templat
 
 /* ===== Palettes ===== */
 /* palettes : encre neutre (jamais teintée), fonds et filets teintés */
-html[data-theme=ardoise]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#F0F3F5;--sand2:#E6EBEF;--clay:#D3DCE4;--line:#D5DCE2;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=ciel]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#EEF4FB;--sand2:#E1ECF8;--clay:#C9DCF1;--line:#CFE0F2;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=petrole]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#EEF4F4;--sand2:#E0EBEB;--clay:#C6DADA;--line:#CFDEDE;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=menthe]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#EDF6F2;--sand2:#DFEEE7;--clay:#C5E0D3;--line:#CDE3D8;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=sauge]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#EFF3F0;--sand2:#E4EAE5;--clay:#D0DAD3;--line:#D3DCD5;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=prune]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F4F1F5;--sand2:#EAE5ED;--clay:#D9D1DF;--line:#DBD5E0;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=lavande]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F3F1FA;--sand2:#E8E4F5;--clay:#D5CEEC;--line:#DAD5EE;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=pierre]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F3EFE8;--sand2:#EAE4DA;--clay:#DDD5C8;--line:#D9D2C7;--field:#808080;--on-dark:#D4D4D4}
-html[data-theme=argile]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#F7EFE9;--sand2:#EEE0D4;--clay:#E0CBB9;--line:#E3D3C5;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=ardoise]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#f6f8f9;--sand2:#eff2f5;--clay:#e1e7ed;--line:#dde2e7;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=ciel]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#f5f8fd;--sand2:#ecf3fa;--clay:#dae7f5;--line:#d8e6f4;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=petrole]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#f5f8f8;--sand2:#ebf2f2;--clay:#d8e6e6;--line:#d8e4e4;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=menthe]{--ink:#1A1A1A;--dark:#1A1A1A;--accent:#1A1A1A;--muted:#595959;--blush:#f4faf7;--sand2:#eaf4ef;--clay:#d8eae1;--line:#d6e8df;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=sauge]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#f5f8f6;--sand2:#edf1ee;--clay:#dfe6e1;--line:#dbe2dd;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=prune]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#f8f7f9;--sand2:#f1eef3;--clay:#e5e0e9;--line:#e1dde6;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=lavande]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#f8f7fc;--sand2:#f0edf9;--clay:#e2def2;--line:#e1ddf1;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=pierre]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#f8f5f1;--sand2:#f1ede7;--clay:#e8e2da;--line:#e0dad1;--field:#808080;--on-dark:#D4D4D4}
+html[data-theme=argile]{--ink:#141414;--dark:#141414;--accent:#141414;--muted:#595959;--blush:#faf5f2;--sand2:#f4ebe3;--clay:#eadccf;--line:#e8dbcf;--field:#808080;--on-dark:#D4D4D4}
 
 .theme-sw{position:fixed;left:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:8px 12px;box-shadow:var(--sh2);font-size:12px;font-weight:700}
 .theme-sw button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #cfcac3;cursor:pointer;background:var(--a);transition:transform .2s}
@@ -365,3 +365,50 @@ nav a:hover,nav a.on{color:var(--ink)}
 .ic{fill:none}
 .ico .ic{width:22px;height:22px}.sec .ico .ic{width:28px;height:28px}.ms .ico .ic,.stats .ico .ic{width:20px;height:20px}
 .ic.sm{width:16px;height:16px}
+
+/* ===== Adouci : CTA encre plus doux (foncés au survol), dégradés atténués ===== */
+:root{--btn:color-mix(in srgb,var(--ink) 80%,#fff)}
+.btn{background:var(--btn);border-color:var(--btn);box-shadow:0 4px 12px rgba(20,20,20,.10)}
+.btn:hover{background:var(--ink);border-color:var(--ink);box-shadow:0 10px 22px rgba(20,20,20,.2)}
+.btn.alt{background:var(--sand2);border-color:var(--line);color:var(--ink);box-shadow:none}
+.btn.alt:hover{background:var(--clay);color:var(--ink);border-color:var(--line);box-shadow:none}
+.cta .btn.alt{background:#fff;border-color:#fff}.cta .btn.alt:hover{background:var(--sand2)}
+.short .btn{background:#fff;border-color:#fff;color:var(--ink)}.short .btn:hover{background:var(--sand2)}
+.mf i{background:var(--btn)}.win .search .btn{box-shadow:none}
+.hero{background:radial-gradient(ellipse 60% 50% at 50% 0,color-mix(in srgb,var(--blush) 70%,transparent),transparent 70%)}
+.frame{background:linear-gradient(180deg,var(--blush),color-mix(in srgb,var(--clay) 45%,var(--blush)));border-color:var(--line)}
+.path.ngo{background:linear-gradient(165deg,var(--sand2),var(--blush));border-color:var(--line)}
+.method .blob{opacity:.3}.method .b2{opacity:.2}
+.far{opacity:.14}
+
+/* ===== Cadre d'exemple du hero : de l'air, peu de texte ===== */
+.frame{max-width:1040px;padding:22px;margin-top:64px}
+.frame .win-body{padding:36px 36px 40px;gap:0}
+.frame .win .search{gap:12px}
+.frame .res{gap:20px;margin-top:32px}
+.frame .res .card{padding:22px 20px;gap:16px}
+.frame .res .card .meta{display:none}
+.frame .res .ini{width:42px;height:42px;font-size:13px}
+.frame .res .card h3{font-size:14.5px}
+.frame .win-bar{padding:14px 18px}
+.note{display:none}
+.fchip{padding:14px 18px;gap:14px}.fchip small{display:none}
+.fc1{left:-26px;bottom:-34px}.fc2{right:-26px;bottom:-34px}
+.figs{margin-top:84px}
+
+/* ===== Fond immobile : la section Preuves glisse dessus, les textes d'après y apparaissent ===== */
+.fixed-zone{position:relative}
+.fx{position:sticky;top:0;height:100vh;margin-bottom:-100vh;z-index:0;overflow:hidden;background:linear-gradient(180deg,var(--sand2),var(--blush));pointer-events:none}
+.fx .far{opacity:.22}
+.fx .far.fa{width:260px;height:260px;top:8%;left:6%;filter:blur(7px)}
+.fx .far.fb{width:200px;height:200px;top:14%;right:8%;filter:blur(5px);animation-delay:-4s}
+.fx .far.fc{width:300px;height:300px;bottom:6%;left:34%;filter:blur(9px);animation-delay:-8s}
+.fx .far.fd{width:170px;height:170px;bottom:12%;right:5%;filter:blur(6px);animation-delay:-11s}
+.fixed-zone>section{position:relative;z-index:1;background:transparent}
+.fixed-zone .proof{background:transparent}
+.fixed-zone .sectors{padding:96px 0 120px}
+.fixed-zone .sectors .head{display:block}.fixed-zone .sectors h2{font-size:34px;letter-spacing:-.03em;max-width:12em}
+.fixed-zone .sectors .secs{margin-top:40px}
+@media(max-width:800px){.fx{display:none}.fixed-zone>section{background:var(--sand2)}.fixed-zone .sectors{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){.fx{position:relative;height:0;margin:0}}
+.fixed-zone~*{position:relative;z-index:2}.fixed-zone~section:not(.band){background:#fff}.fixed-zone{overflow:clip}
