@@ -307,3 +307,11 @@ a.card h3,.ap h3,.b h3{width:fit-content;padding-bottom:2px}
 .path{min-height:0}.path .lead{margin:8px 0 26px;font-size:15px}.path .btn{margin-top:auto}
 @media(max-width:1000px){.secs{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:800px){.secs{grid-template-columns:1fr 1fr;gap:12px}.sec{padding:22px 10px 30px}.sec small{opacity:1;transform:none}.figs{margin-top:40px}.figs b{font-size:24px}.figs>div{padding:0 4px}.sectors{padding:44px 0 32px}}
+
+/* ===== Encore plus léger ===== */
+.path{padding:40px 32px;align-items:flex-start}.path h2{margin:6px 0 24px;font-size:28px}.path .ico{margin-bottom:8px;width:52px;height:52px}
+.sectors .head{margin-bottom:24px}.sectors{padding:56px 0 48px}
+.res .card{gap:12px}
+.ap{gap:12px}.org{gap:14px}
+section{padding:48px 0}
+.res .card p{display:none}
