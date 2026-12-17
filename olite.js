@@ -78,3 +78,34 @@
 })();
 /* lueur qui suit le curseur sur les tuiles */
 document.querySelectorAll('.gl').forEach(function (e) { e.addEventListener('pointermove', function (ev) { var r = e.getBoundingClientRect(); e.style.setProperty('--mx', (ev.clientX - r.left) + 'px'); e.style.setProperty('--my', (ev.clientY - r.top) + 'px'); }); });
+/* palette mémorisée (maquette) */
+(function () {
+  var t = localStorage.getItem('olite-theme'); if (t && t !== 'encre') document.documentElement.setAttribute('data-theme', t);
+  var sw = document.getElementById('tsw'); if (!sw) return;
+  var set = function (n) { if (n === 'encre') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', n); localStorage.setItem('olite-theme', n); sw.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.t === n); }); };
+  sw.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.t); }); });
+  set(t || 'encre');
+})();
+/* méthode : étapes, trait qui se remplit, texte manuscrit qui s'écrit */
+(function () {
+  var box = document.getElementById('msteps'); if (!box) return;
+  var steps = box.querySelectorAll('.ms'), panels = document.querySelectorAll('.mpanel'), fill = document.getElementById('mfill'), hw = document.getElementById('hw'), url = document.getElementById('murl');
+  var notes = ['commencez par chercher', 'votre fiche, votre vérité', 'un appel, un seul clic', 'plus un e-mail perdu'];
+  var urls = ['olite.org/repertoire', 'olite.org/revendiquer', 'olite.org/mon-espace', 'olite.org/inbox'];
+  var cur = 0, timer, paused = false, shown = false;
+  function go(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle('on', k === i); s.classList.toggle('past', k < i); });
+    panels.forEach(function (p, k) { p.classList.toggle('on', k === i); });
+    var a = steps[0].offsetTop + steps[0].offsetHeight / 2, b = steps[i].offsetTop + steps[i].offsetHeight / 2;
+    fill.style.height = (b - a) + 'px';
+    url.textContent = urls[i];
+    var w = hw.cloneNode(false); w.id = 'hw'; w.textContent = notes[i]; w.style.setProperty('--n', notes[i].length); w.style.setProperty('--t', (notes[i].length * 0.07) + 's');
+    hw.parentNode.replaceChild(w, hw); hw = w;
+    var ar = document.querySelector('#hnote .hand-arrow'); var c = ar.cloneNode(true); ar.parentNode.replaceChild(c, ar);
+  }
+  function loop() { clearInterval(timer); timer = setInterval(function () { if (!paused && shown) go((cur + 1) % steps.length); }, 4500); }
+  steps.forEach(function (s, k) { s.addEventListener('click', function () { go(k); loop(); }); s.addEventListener('mouseenter', function () { paused = true; go(k); }); s.addEventListener('mouseleave', function () { paused = false; loop(); }); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { shown = en[0].isIntersecting; if (shown) go(cur); }, { threshold: .3 }).observe(box); else shown = true;
+  go(0); loop();
+})();
