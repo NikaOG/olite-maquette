@@ -53,7 +53,7 @@
   if (h) { var f = function () { h.classList.toggle('sc', scrollY > 8); }; f(); addEventListener('scroll', f, { passive: true }); }
 
   /* apparition au défilement */
-  var sel = '.rv, section .wrap > h2, .steps .card, .secs .sec, .ap, .org, .list .card, .fiche .card, .flow > *';
+  var sel = '.rv, .head, .b, .path, .steps .card, .ap, .org, .faq details, .cta, .stats > div, .list .card, .fiche .card, .flow > *';
   var els = document.querySelectorAll(sel);
   var seen = function (e) { e.classList.add('in'); setTimeout(function () { e.classList.remove('rv', 'in'); e.style.removeProperty('--d'); }, 1000); };
   if (reduce || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.remove('rv'); }); }
@@ -76,3 +76,5 @@
   var bm = { 'envoyer': 'send', 'garder': 'mark', "c'est mon": 'badge', 'comparer': 'layers', 'chercher': 'search', 'continuer': 'arrow', 'retour': 'arrow', 'créer': 'arrow', 'demander': 'arrow', 'postuler': 'up' };
   document.querySelectorAll('.btn:not(:has(.ic))').forEach(function (b) { var t = b.textContent.trim().toLowerCase(); for (var k in bm) if (t.indexOf(k) === 0) { b.insertAdjacentHTML(k === 'garder' ? 'afterbegin' : 'beforeend', icon(bm[k])); if (k === 'garder') b.lastChild; break; } });
 })();
+/* lueur qui suit le curseur sur les tuiles */
+document.querySelectorAll('.gl').forEach(function (e) { e.addEventListener('pointermove', function (ev) { var r = e.getBoundingClientRect(); e.style.setProperty('--mx', (ev.clientX - r.left) + 'px'); e.style.setProperty('--my', (ev.clientY - r.top) + 'px'); }); });
