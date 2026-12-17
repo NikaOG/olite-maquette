@@ -26,7 +26,7 @@ section{padding:56px 0}
 .hide{}
 
 /* icones */
-.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+.ic{width:20px;height:20px;flex:none;fill:currentColor;vertical-align:-4px}
 .ic.sm{width:16px;height:16px;vertical-align:-3px;margin-right:6px}
 .ico{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:var(--r-md);background:var(--clay);color:var(--ink);flex:none;transition:background .25s,color .25s,transform .25s}
 .ico.dk{background:var(--ink);color:#fff}.ico.wh{background:#fff;box-shadow:var(--sh1)}
@@ -271,3 +271,17 @@ html[data-theme=encre]{--blush:#FAF8F5}
 @media(max-width:1000px){.mgrid{grid-template-columns:1fr}.mstage{padding-top:34px}.mh h2{font-size:30px}}
 @media(max-width:800px){.mh h2{font-size:26px}.ms p{max-height:60px;opacity:1;margin-top:4px}.hand{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.hand .w{width:100%;animation:none}.hand-arrow{stroke-dashoffset:0;animation:none}.far,.mh .doodles svg{animation:none}.mpanel.on{animation:none}}
+
+/* ===== Soulignements au survol (rétablis) ===== */
+nav a,.right>a:not(.btn),.fcols a:not(.logo),.crumb a,.ap h3,a.card h3,.b h3,.row2 b{background:linear-gradient(currentColor,currentColor) left calc(100% - 1px)/0 2px no-repeat;transition:background-size .28s var(--ease),color .2s,background-color .2s,transform .2s}
+nav a:hover,nav a.on,.right>a:not(.btn):hover,.fcols a:not(.logo):hover,.crumb a:hover{background-size:100% 2px}
+nav a,.right>a:not(.btn){border-radius:0;padding:8px 2px}
+nav{gap:22px}nav a:hover{background-color:transparent;color:var(--ink)}nav a.on{background-color:transparent;color:var(--ink)}
+.right>a:not(.btn):hover{background-color:transparent}.right{gap:18px}
+a.card:hover h3,.ap:hover h3,.b:hover h3{background-size:100% 2px}
+a.card h3,.ap h3,.b h3{width:fit-content;padding-bottom:2px}
+.fcols a:not(.logo){display:block;width:max-content;max-width:100%}.fcols a:hover{transform:none}
+.link{text-decoration:underline 1px;text-underline-offset:5px;text-decoration-color:currentColor}
+.link:hover{text-decoration-thickness:2px}
+.crumb a:hover,footer a:hover{text-decoration:none}
+.ico .ic{width:24px;height:24px}.ms .ico .ic,.stats .ico .ic{width:22px;height:22px}.ic.sm{width:17px;height:17px}
