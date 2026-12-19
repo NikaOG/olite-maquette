@@ -53,7 +53,7 @@
   if (h) { var f = function () { h.classList.toggle('sc', scrollY > 8); }; f(); addEventListener('scroll', f, { passive: true }); }
 
   /* apparition au défilement */
-  var sel = '.rv, .head, .sec, .figs > div, .path, .steps .card, .ap, .org, .faq details, .cta, .stats > div, .list .card, .fiche .card, .flow > *';
+  var sel = '.rv, .tri .card, .vs-r, .pcard, .plan, .head, .sec, .figs > div, .path, .steps .card, .ap, .org, .faq details, .cta, .stats > div, .list .card, .fiche .card, .flow > *';
   var els = document.querySelectorAll(sel);
   var seen = function (e) { e.classList.add('in'); setTimeout(function () { e.classList.remove('rv', 'in'); e.style.removeProperty('--d'); }, 1000); };
   if (reduce || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.remove('rv'); }); }
