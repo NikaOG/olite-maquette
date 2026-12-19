@@ -84,27 +84,27 @@
   sw.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.t); }); });
   set(t || 'encre');
 })();
-/* méthode : étapes, trait qui se remplit, texte manuscrit qui s'écrit */
+/* méthode : étapes et variantes du cadre */
 (function () {
   var box = document.getElementById('msteps'); if (!box) return;
-  var steps = box.querySelectorAll('.ms'), panels = document.querySelectorAll('.mpanel'), fill = document.getElementById('mfill'), hw = document.getElementById('hw'), url = document.getElementById('murl');
-  var notes = ['commencez par chercher', 'votre fiche, votre vérité', 'un appel, un seul clic', 'plus un e-mail perdu'];
-  var urls = ['olite.org/repertoire', 'olite.org/revendiquer', 'olite.org/mon-espace', 'olite.org/inbox'];
-  var cur = 0, timer, paused = false, shown = false;
+  var sec = document.getElementById('methode'), frame = sec.querySelector('.m2-frame');
+  var steps = box.querySelectorAll('.ms'), cur = 0, paused = false, shown = false, timer;
+  var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
   function go(i) {
     cur = i;
-    box.parentNode.addEventListener('mouseenter', function () { paused = true; }); box.parentNode.addEventListener('mouseleave', function () { paused = false; });
-  steps.forEach(function (s, k) { s.classList.toggle('on', k === i); s.classList.toggle('past', k < i); });
-    panels.forEach(function (p, k) { p.classList.toggle('on', k === i); });
-    var a = steps[0].offsetTop + steps[0].offsetHeight / 2, b = steps[i].offsetTop + steps[i].offsetHeight / 2;
-    fill.style.height = (b - a) + 'px';
-    url.textContent = urls[i];
-    var w = hw.cloneNode(false); w.id = 'hw'; w.textContent = notes[i]; w.style.setProperty('--n', notes[i].length); w.style.setProperty('--t', (notes[i].length * 0.07) + 's');
-    hw.parentNode.replaceChild(w, hw); hw = w;
-    var ar = document.querySelector('#hnote .hand-arrow'); var c = ar.cloneNode(true); ar.parentNode.replaceChild(c, ar);
+    steps.forEach(function (s, k) { s.classList.toggle('on', k === i); });
+    sec.querySelectorAll('.mpanel').forEach(function (p) { p.classList.toggle('on', +p.dataset.i === i); });
+    document.getElementById('mnum').textContent = '0' + (i + 1);
+    document.getElementById('mname').textContent = steps[i].querySelector('h3').textContent;
   }
-  function loop() { clearInterval(timer); timer = setInterval(function () { if (!paused && shown) go((cur + 1) % steps.length); }, 4500); }
-  steps.forEach(function (s, k) { s.addEventListener('click', function () { go(k); loop(); });  });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { shown = en[0].isIntersecting; if (shown) go(cur); }, { threshold: .3 }).observe(box); else shown = true;
-  go(0); loop();
+  function loop() { clearInterval(timer); if (!reduce) timer = setInterval(function () { if (!paused && shown) go((cur + 1) % steps.length); }, 4500); }
+  steps.forEach(function (s, k) { s.addEventListener('click', function () { go(k); loop(); }); });
+  var grid = sec.querySelector('.m2-grid');
+  grid.addEventListener('mouseenter', function () { paused = true; }); grid.addEventListener('mouseleave', function () { paused = false; });
+  var btns = sec.querySelectorAll('.vsw button');
+  function variant(v) { frame.dataset.v = v; btns.forEach(function (b) { b.classList.toggle('on', b.dataset.v === v); }); localStorage.setItem('olite-cadre', v); }
+  btns.forEach(function (b) { b.addEventListener('click', function () { variant(b.dataset.v); }); });
+  variant(localStorage.getItem('olite-cadre') || 'photo');
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { shown = en[0].isIntersecting; }, { threshold: .3 }).observe(sec); else shown = true;
+  loop();
 })();
