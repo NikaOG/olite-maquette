@@ -535,3 +535,4 @@ a.card:hover h3,.ap:hover h3,.b:hover h3,.sec:hover h3{background-size:0!importa
 .m2-c{border-radius:var(--r-lg);padding:24px;background:var(--sand2);display:flex;flex-direction:column;align-items:flex-start}.m2-c b{font-size:38px;letter-spacing:-.04em;line-height:1}.m2-c p{font-size:13.5px;color:var(--muted);margin:8px 0 18px}.m2-c>:last-child{margin-top:auto}
 .m2-c.dk{background:var(--ink);color:#fff}.m2-c.dk p{color:#d9d4d0}.m2-c.dk .link{color:#fff}
 @media(max-width:900px){.method.m2{padding:56px 0}.m2-top h2{font-size:30px}.m2-grid{grid-template-columns:1fr}.m2-frame{min-height:460px}.m2-lead{font-size:18px}.m2-cards{grid-template-columns:1fr}}
+.st-in p{margin:0;max-width:30em;font-size:16px;color:#d9d4d0}
