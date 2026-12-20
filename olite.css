@@ -614,3 +614,4 @@ body{background:var(--page)}
 .m2-frame::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(14,14,14,.6),rgba(14,14,14,.82))}
 .m2-frame .v-text{z-index:2}.m2-tag{z-index:3}
 .tx em{opacity:.4}
+.ab-video{max-width:1112px;margin:44px auto 0;border-radius:var(--r-xl);overflow:hidden;aspect-ratio:16/7;background:var(--clay)}.ab-video video{width:100%;height:100%;object-fit:cover;display:block}@media(max-width:900px){.ab-video{margin:32px 16px 0;aspect-ratio:16/10}}@media(prefers-reduced-motion:reduce){.ab-video video{display:none}}
