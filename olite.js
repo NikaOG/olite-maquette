@@ -101,10 +101,6 @@
   steps.forEach(function (s, k) { s.addEventListener('click', function () { go(k); loop(); }); });
   var grid = sec.querySelector('.m2-grid');
   grid.addEventListener('mouseenter', function () { paused = true; }); grid.addEventListener('mouseleave', function () { paused = false; });
-  var btns = sec.querySelectorAll('.vsw button');
-  function variant(v) { frame.dataset.v = v; btns.forEach(function (b) { b.classList.toggle('on', b.dataset.v === v); }); localStorage.setItem('olite-cadre', v); }
-  btns.forEach(function (b) { b.addEventListener('click', function () { variant(b.dataset.v); }); });
-  variant(localStorage.getItem('olite-cadre') || 'photo');
   if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { shown = en[0].isIntersecting; }, { threshold: .3 }).observe(sec); else shown = true;
   loop();
 })();
