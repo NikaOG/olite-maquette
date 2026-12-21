@@ -76,14 +76,6 @@
   var bm = { 'envoyer': 'send', 'garder': 'mark', "c'est mon": 'badge', 'comparer': 'layers', 'chercher': 'search', 'continuer': 'arrow', 'retour': 'arrow', 'créer': 'arrow', 'demander': 'arrow', 'postuler': 'up' };
   document.querySelectorAll('.btn:not(:has(.ic))').forEach(function (b) { var t = b.textContent.trim().toLowerCase(); for (var k in bm) if (t.indexOf(k) === 0) { b.insertAdjacentHTML(k === 'garder' ? 'afterbegin' : 'beforeend', icon(bm[k])); if (k === 'garder') b.lastChild; break; } });
 })();
-/* palette mémorisée (maquette) */
-(function () {
-  var t = localStorage.getItem('olite-theme'); if (t && t !== 'encre') document.documentElement.setAttribute('data-theme', t);
-  var sw = document.getElementById('tsw'); if (!sw) return;
-  var set = function (n) { if (n === 'encre') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', n); localStorage.setItem('olite-theme', n); sw.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.t === n); }); };
-  sw.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.t); }); });
-  set(t || 'encre');
-})();
 /* méthode : étapes et variantes du cadre */
 (function () {
   var box = document.getElementById('msteps'); if (!box) return;
