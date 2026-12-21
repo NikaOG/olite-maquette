@@ -649,3 +649,9 @@ body{background:var(--page)}
 nav a:hover,nav a.on{background-image:linear-gradient(var(--brand),var(--brand))}
 .asof{font-size:12.5px;color:var(--muted);margin:0 0 12px}
 .ok-msg[hidden]{display:none}
+/* ===== Teinte retenue : Argile ===== */
+:root{--page:#FAF5F2;--blush:#FAF5F2;--sand2:#F4EBE3;--clay:#EADCCF;--line:#E8DBCF;--field:#808080;--brand-text:#9E3F11}
+.kick{color:var(--brand-text)}
+.cta .kick,.short .kick,footer .kick{color:#fff}
+header .logo img{height:27px}
+.band{background:var(--sand2)}
