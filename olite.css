@@ -641,7 +641,7 @@ body{background:var(--page)}
 .ab-photo{padding:0 0 64px}.ab-photo .img-ph{aspect-ratio:16/6}.ab-photo img{object-position:50% 60%}@media(max-width:900px){.ab-photo .img-ph{aspect-ratio:4/3}}.pcard .img-ph.photo{aspect-ratio:4/3}
 
 /* ===== Marque : logo et orange Olite soutenu ===== */
-:root{--brand:#CB521D}
+:root{--brand:#F67748}
 .logo{display:inline-flex;align-items:center}.logo img{display:block;height:32px;width:auto}
 .fcols .logo{display:inline-flex}.fcols .logo img{height:38px}
 .kick{color:var(--brand)}
